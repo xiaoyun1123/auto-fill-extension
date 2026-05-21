@@ -1,0 +1,62 @@
+{
+  "basic": {
+    "name": "",
+    "gender": "",
+    "birth": "",
+    "phone": "",
+    "email": "",
+    "idCard": "",
+    "politicalStatus": "",
+    "nativePlace": "",
+    "hukou": "",
+    "currentCity": ""
+  },
+  "education": [
+    {
+      "school": "",
+      "degree": "",
+      "major": "",
+      "start": "",
+      "end": "",
+      "gpa": "",
+      "ranking": "",
+      "advisor": "",
+      "isKeyLab": false
+    }
+  ],
+  "internships": [
+    {
+      "company": "",
+      "position": "",
+      "start": "",
+      "end": "",
+      "description": ""
+    }
+  ],
+  "projects": [
+    {
+      "name": "",
+      "role": "",
+      "start": "",
+      "end": "",
+      "techStack": "",
+      "description": ""
+    }
+  ],
+  "skills": "",
+  "certificates": "",
+  "awards": "",
+  "languages": "",
+  "selfIntro": "",
+  "socialLinks": {
+    "linkedin": "",
+    "github": "",
+    "website": ""
+  },
+  "intent": {
+    "expectedCity": "",
+    "expectedSalary": "",
+    "expectedPosition": "",
+    "availableDate": ""
+  }
+}

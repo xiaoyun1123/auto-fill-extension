@@ -1,0 +1,259 @@
+{
+  "_comment": "站点级规则覆盖：当 URL 匹配时，绕过通用模糊匹配，直接使用硬编码映射。优先级高于 field_mapping.json。",
+
+  "mioffice.cn": {
+    "urlPattern": "mioffice.cn|xiao米",
+    "comment": "小米招聘系统（mioffice），中文 label 优先",
+    "labelOverrides": {
+      "姓名": "basic.name",
+      "邮箱": "basic.email",
+      "性别": "basic.gender",
+      "出生日期": "basic.birth",
+      "手机号码": "basic.phone",
+      "手机号": "basic.phone",
+      "联系电话": "basic.phone",
+      "身份证号": "basic.idCard",
+      "身份证号码": "basic.idCard",
+      "家乡": "basic.nativePlace",
+      "籍贯": "basic.nativePlace",
+      "现居城市": "basic.currentCity",
+      "所在城市": "basic.currentCity",
+      "现居住地": "basic.currentCity",
+      "学校名称": "education.school",
+      "毕业院校": "education.school",
+      "学校": "education.school",
+      "学历": "education.degree",
+      "最高学历": "education.degree",
+      "学位": "education.degree",
+      "专业": "education.major",
+      "所学专业": "education.major",
+      "专业名称": "education.major",
+      "入学时间": "education.start",
+      "毕业时间": "education.end",
+      "预计毕业时间": "education.end",
+      "公司名称": "internship.company",
+      "实习单位": "internship.company",
+      "工作单位": "internship.company",
+      "岗位": "internship.position",
+      "职位": "internship.position",
+      "实习岗位": "internship.position",
+      "开始时间": "internship.start",
+      "结束时间": "internship.end",
+      "工作描述": "internship.description",
+      "工作内容": "internship.description",
+      "项目名称": "project.name",
+      "项目角色": "project.role",
+      "项目描述": "project.description",
+      "专业技能": "skills",
+      "技能": "skills",
+      "证书": "certificates",
+      "获奖": "awards",
+      "荣誉": "awards",
+      "语言能力": "languages",
+      "外语": "languages",
+      "自我评价": "selfIntro",
+      "自我介绍": "selfIntro",
+      "期望城市": "intent.expectedCity",
+      "期望工作城市": "intent.expectedCity",
+      "期望薪资": "intent.expectedSalary",
+      "薪资要求": "intent.expectedSalary",
+      "意向岗位": "intent.expectedPosition",
+      "期望职位": "intent.expectedPosition",
+      "到岗时间": "intent.availableDate"
+    }
+  },
+
+  "greenhouse.io": {
+    "urlPattern": "greenhouse.io",
+    "overrides": {
+      "#first_name": "basic.name",
+      "#last_name": "basic.name",
+      "#email": "basic.email",
+      "#phone": "basic.phone",
+      "#job_application_answers_attributes_0_string_value": "education.school",
+      "#job_application_answers_attributes_1_string_value": "education.degree",
+      "#job_application_answers_attributes_2_string_value": "education.major"
+    },
+    "labelOverrides": {
+      "First Name": "basic.name",
+      "Last Name": "basic.name",
+      "Email": "basic.email",
+      "Phone": "basic.phone",
+      "City": "basic.currentCity",
+      "Country": "basic.currentCity",
+      "LinkedIn Profile": "socialLinks.linkedin",
+      "GitHub Profile": "socialLinks.github",
+      "University": "education.school",
+      "Degree": "education.degree",
+      "Discipline": "education.major",
+      "Graduation Year": "education.end",
+      "GPA": "education.gpa",
+      "Gender": "basic.gender",
+      "Race/Ethnicity": "basic.nation"
+    }
+  },
+
+  "workday": {
+    "urlPattern": "myworkdayjobs.com|workday.com",
+    "attrOverrides": {
+      "data-automation-id": {
+        "legalNameSection_firstName": "basic.name",
+        "legalNameSection_lastName": "basic.name",
+        "email": "basic.email",
+        "phone": "basic.phone",
+        "addressSection_addressLine1": "basic.currentCity",
+        "city": "basic.currentCity",
+        "country": "basic.currentCity"
+      }
+    }
+  },
+
+  "lever.co": {
+    "urlPattern": "lever.co",
+    "overrides": {
+      "#name": "basic.name",
+      "#email": "basic.email",
+      "#phone": "basic.phone",
+      "#org": "education.school",
+      "#urls\\[LinkedIn\\]": "socialLinks.linkedin",
+      "#urls\\[GitHub\\]": "socialLinks.github"
+    }
+  },
+
+  "mokahr.com": {
+    "urlPattern": "mokahr.com",
+    "comment": "Moka 招聘系统，国内互联网企业常用",
+    "labelOverrides": {
+      "姓名": "basic.name",
+      "手机号": "basic.phone",
+      "手机号码": "basic.phone",
+      "邮箱": "basic.email",
+      "性别": "basic.gender",
+      "出生日期": "basic.birth",
+      "最高学历": "education.degree",
+      "学校名称": "education.school",
+      "毕业院校": "education.school",
+      "专业": "education.major",
+      "毕业时间": "education.end",
+      "当前城市": "basic.currentCity",
+      "所在城市": "basic.currentCity",
+      "期望城市": "intent.expectedCity",
+      "期望薪资": "intent.expectedSalary"
+    }
+  },
+
+  "beisen": {
+    "urlPattern": "beisen|北森",
+    "comment": "北森招聘系统，国企/央企常用",
+    "labelOverrides": {
+      "姓名": "basic.name",
+      "性别": "basic.gender",
+      "出生日期": "basic.birth",
+      "出生年月": "basic.birth",
+      "手机号码": "basic.phone",
+      "联系电话": "basic.phone",
+      "电子邮箱": "basic.email",
+      "邮箱": "basic.email",
+      "政治面貌": "basic.politicalStatus",
+      "民族": "basic.nation",
+      "籍贯": "basic.nativePlace",
+      "户口所在地": "basic.hukou",
+      "户籍所在地": "basic.hukou",
+      "现居住地": "basic.currentCity",
+      "现居城市": "basic.currentCity",
+      "毕业学校": "education.school",
+      "毕业院校": "education.school",
+      "学历": "education.degree",
+      "学位": "education.degree",
+      "专业名称": "education.major",
+      "所学专业": "education.major",
+      "毕业时间": "education.end",
+      "入学时间": "education.start",
+      "身份证号": "basic.idCard",
+      "证件号码": "basic.idCard",
+      "身份证号码": "basic.idCard",
+      "期望工作地点": "intent.expectedCity",
+      "期望工作城市": "intent.expectedCity",
+      "期望薪资": "intent.expectedSalary",
+      "期望薪酬": "intent.expectedSalary",
+      "到岗时间": "intent.availableDate",
+      "可到岗时间": "intent.availableDate"
+    }
+  },
+
+  "zhaopin.com": {
+    "urlPattern": "zhaopin\\.com",
+    "comment": "智联招聘",
+    "labelOverrides": {
+      "姓名": "basic.name",
+      "性别": "basic.gender",
+      "出生日期": "basic.birth",
+      "手机": "basic.phone",
+      "邮箱": "basic.email",
+      "最高学历": "education.degree",
+      "学校": "education.school",
+      "专业": "education.major",
+      "毕业时间": "education.end",
+      "现居地": "basic.currentCity",
+      "期望职位": "intent.expectedPosition",
+      "期望薪资": "intent.expectedSalary",
+      "期望城市": "intent.expectedCity"
+    }
+  },
+
+  "51job.com": {
+    "urlPattern": "51job\\.com",
+    "comment": "前程无忧",
+    "labelOverrides": {
+      "姓名": "basic.name",
+      "性别": "basic.gender",
+      "出生日期": "basic.birth",
+      "手机": "basic.phone",
+      "邮箱": "basic.email",
+      "最高学历": "education.degree",
+      "学校": "education.school",
+      "专业": "education.major",
+      "毕业时间": "education.end",
+      "现居地": "basic.currentCity",
+      "期望职位": "intent.expectedPosition",
+      "期望薪资": "intent.expectedSalary",
+      "期望城市": "intent.expectedCity"
+    }
+  },
+
+  "lagou.com": {
+    "urlPattern": "lagou\\.com",
+    "comment": "拉勾网，互联网行业",
+    "labelOverrides": {
+      "姓名": "basic.name",
+      "手机": "basic.phone",
+      "邮箱": "basic.email",
+      "最高学历": "education.degree",
+      "学校": "education.school",
+      "专业": "education.major",
+      "毕业时间": "education.end",
+      "现居地": "basic.currentCity",
+      "期望职位": "intent.expectedPosition",
+      "期望薪资": "intent.expectedSalary",
+      "期望城市": "intent.expectedCity"
+    }
+  },
+
+  "nowcoder.com": {
+    "urlPattern": "nowcoder\\.com",
+    "comment": "牛客网",
+    "labelOverrides": {
+      "姓名": "basic.name",
+      "手机": "basic.phone",
+      "邮箱": "basic.email",
+      "最高学历": "education.degree",
+      "学校": "education.school",
+      "专业": "education.major",
+      "毕业时间": "education.end",
+      "现居地": "basic.currentCity",
+      "期望职位": "intent.expectedPosition",
+      "期望薪资": "intent.expectedSalary",
+      "期望城市": "intent.expectedCity"
+    }
+  }
+}

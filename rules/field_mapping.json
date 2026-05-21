@@ -1,0 +1,562 @@
+{
+  "basic.name": {
+    "keys": [
+      "name",
+      "realname",
+      "real_name",
+      "username",
+      "fullname",
+      "full_name",
+      "姓名",
+      "名字",
+      "真实姓名",
+      "first_name",
+      "given_name",
+      "last_name",
+      "surname",
+      "family_name"
+    ],
+    "type": "text"
+  },
+  "basic.gender": {
+    "keys": [
+      "gender",
+      "sex",
+      "性别",
+      "xb"
+    ],
+    "type": "select"
+  },
+  "basic.birth": {
+    "keys": [
+      "birth",
+      "birthday",
+      "birthdate",
+      "birth_date",
+      "date_of_birth",
+      "dob",
+      "出生日期",
+      "生日",
+      "出生年月",
+      "出生",
+      "birth_date",
+      "dob",
+      "出生日期",
+      "生日",
+      "出生年月",
+      "出生",
+      "date_of_birth",
+      "csny",
+      "csrq"
+    ],
+    "type": "date"
+  },
+  "basic.phone": {
+    "keys": [
+      "phone",
+      "mobile",
+      "cellphone",
+      "cell",
+      "telephone",
+      "tel",
+      "phonenumber",
+      "phone_number",
+      "手机",
+      "手机号",
+      "手机号码",
+      "电话",
+      "联系电话",
+      "联系方式",
+      "mobilephone",
+      "mobile_phone"
+    ],
+    "type": "text"
+  },
+  "basic.email": {
+    "keys": [
+      "email",
+      "mail",
+      "e-mail",
+      "emailaddress",
+      "email_address",
+      "邮箱",
+      "电子邮件",
+      "电子邮箱",
+      "邮件"
+    ],
+    "type": "text"
+  },
+  "basic.idCard": {
+    "keys": [
+      "idcard",
+      "idnumber",
+      "id_number",
+      "identity",
+      "identitycard",
+      "identity_card",
+      "身份证",
+      "身份证号",
+      "身份证号码",
+      "证件号码",
+      "证件号",
+      "证件号码",
+      "公民身份号码",
+      "id_number",
+      "个人证件"
+    ],
+    "type": "text"
+  },
+  "basic.politicalStatus": {
+    "keys": [
+      "political",
+      "politics",
+      "politicalstatus",
+      "political_status",
+      "政治面貌",
+      "zzmm",
+      "zzmm",
+      "政治",
+      "politic",
+      "party",
+      "党团",
+      "party_member"
+    ],
+    "type": "select"
+  },
+  "basic.nativePlace": {
+    "keys": [
+      "native",
+      "nativeplace",
+      "native_place",
+      "hometown",
+      "籍贯",
+      "出生地",
+      "家乡"
+    ],
+    "type": "text"
+  },
+  "basic.hukou": {
+    "keys": [
+      "hukou",
+      "household",
+      "residence",
+      "户口",
+      "户籍",
+      "户口所在地",
+      "户籍地",
+      "户籍所在地",
+      "户口类型"
+    ],
+    "type": "text"
+  },
+  "basic.currentCity": {
+    "keys": [
+      "city",
+      "currentcity",
+      "current_city",
+      "livecity",
+      "live_city",
+      "location",
+      "country",
+      "residence",
+      "所在城市",
+      "现居城市",
+      "现居住地",
+      "居住城市",
+      "现居",
+      "国家",
+      "所在国家",
+      "居住国家",
+      "country_of_residence",
+      "现居",
+      "现居地",
+      "居住地",
+      "所在地区",
+      "现在居住",
+      "live_in"
+    ],
+    "type": "text"
+  },
+  "education.school": {
+    "keys": [
+      "school",
+      "schoolname",
+      "school_name",
+      "university",
+      "college",
+      "institution",
+      "毕业院校",
+      "学校",
+      "学校名称",
+      "院校",
+      "graduateSchool"
+    ],
+    "type": "text"
+  },
+  "education.degree": {
+    "keys": [
+      "degree",
+      "education",
+      "highesteducation",
+      "highest_education",
+      "educationlevel",
+      "education_level",
+      "学历",
+      "学位",
+      "最高学历",
+      "educationBackground"
+    ],
+    "type": "select"
+  },
+  "education.major": {
+    "keys": [
+      "major",
+      "specialty",
+      "profession",
+      "discipline",
+      "专业",
+      "主修",
+      "所学专业",
+      "专业名称"
+    ],
+    "type": "text"
+  },
+  "education.start": {
+    "keys": [
+      "education_start",
+      "educationstart",
+      "entrancedate",
+      "entrance_date",
+      "入学时间",
+      "入学年月",
+      "开始时间",
+      "在校时间起",
+      "edu_start"
+    ],
+    "type": "date"
+  },
+  "education.end": {
+    "keys": [
+      "education_end",
+      "educationend",
+      "graduatedate",
+      "graduate_date",
+      "graduation",
+      "graduationdate",
+      "graduation_date",
+      "毕业时间",
+      "毕业年月",
+      "预计毕业",
+      "结束时间",
+      "edu_end",
+      "expectedGraduation"
+    ],
+    "type": "date"
+  },
+  "education.gpa": {
+    "keys": [
+      "gpa",
+      "score",
+      "grade",
+      "成绩",
+      "平均分",
+      "绩点",
+      "学分绩",
+      "平均成绩",
+      "学习成绩"
+    ],
+    "type": "text"
+  },
+  "education.ranking": {
+    "keys": [
+      "ranking",
+      "rank",
+      "排名",
+      "班级排名",
+      "专业排名",
+      "学习成绩排名"
+    ],
+    "type": "text"
+  },
+  "education.advisor": {
+    "keys": [
+      "advisor",
+      "tutor",
+      "supervisor",
+      "导师",
+      "导师姓名",
+      "指导教师"
+    ],
+    "type": "text"
+  },
+  "internship.company": {
+    "keys": [
+      "company",
+      "companyname",
+      "company_name",
+      "employer",
+      "organization",
+      "公司",
+      "公司名称",
+      "单位",
+      "实习单位",
+      "工作单位",
+      "enterprise"
+    ],
+    "type": "text"
+  },
+  "internship.position": {
+    "keys": [
+      "position",
+      "jobtitle",
+      "job_title",
+      "title",
+      "role",
+      "职位",
+      "岗位",
+      "职务",
+      "工作职位",
+      "实习岗位",
+      "job"
+    ],
+    "type": "text"
+  },
+  "internship.start": {
+    "keys": [
+      "work_start",
+      "workstart",
+      "intern_start",
+      "实习开始",
+      "工作开始",
+      "startdate",
+      "start_date"
+    ],
+    "type": "date"
+  },
+  "internship.end": {
+    "keys": [
+      "work_end",
+      "workend",
+      "intern_end",
+      "实习结束",
+      "工作结束",
+      "enddate",
+      "end_date"
+    ],
+    "type": "date"
+  },
+  "internship.description": {
+    "keys": [
+      "description",
+      "duty",
+      "responsibility",
+      "workdescription",
+      "work_description",
+      "工作描述",
+      "工作内容",
+      "职责",
+      "实习内容",
+      "工作职责",
+      "主要工作"
+    ],
+    "type": "textarea"
+  },
+  "project.name": {
+    "keys": [
+      "project",
+      "projectname",
+      "project_name",
+      "项目名称",
+      "项目",
+      "课题名称"
+    ],
+    "type": "text"
+  },
+  "project.role": {
+    "keys": [
+      "project_role",
+      "role",
+      "项目角色",
+      "担任角色",
+      "个人职责"
+    ],
+    "type": "text"
+  },
+  "project.description": {
+    "keys": [
+      "project_description",
+      "project_desc",
+      "项目描述",
+      "项目内容",
+      "项目成果",
+      "项目简介"
+    ],
+    "type": "textarea"
+  },
+  "skills": {
+    "keys": [
+      "skills",
+      "skill",
+      "techstack",
+      "tech_stack",
+      "专业技能",
+      "技能",
+      "技术栈",
+      "技能特长",
+      "专业能力",
+      "technical_skills"
+    ],
+    "type": "textarea"
+  },
+  "certificates": {
+    "keys": [
+      "certificates",
+      "certification",
+      "certs",
+      "证书",
+      "资格证书",
+      "职业资格",
+      "认证"
+    ],
+    "type": "textarea"
+  },
+  "awards": {
+    "keys": [
+      "awards",
+      "honors",
+      "prizes",
+      "scholarship",
+      "获奖",
+      "荣誉",
+      "奖励",
+      "奖学金",
+      "荣誉称号",
+      "获奖情况",
+      "所获奖励"
+    ],
+    "type": "textarea"
+  },
+  "languages": {
+    "keys": [
+      "language",
+      "languages",
+      "外语",
+      "语言能力",
+      "英语水平",
+      "外语水平",
+      "语种",
+      "language_skills",
+      "english_level"
+    ],
+    "type": "text"
+  },
+  "selfIntro": {
+    "keys": [
+      "intro",
+      "introduction",
+      "selfintro",
+      "self_intro",
+      "selfassessment",
+      "self_assessment",
+      "selfevaluation",
+      "自我介绍",
+      "自我评价",
+      "个人评价",
+      "个人简介",
+      "自我描述"
+    ],
+    "type": "textarea"
+  },
+  "socialLinks.linkedin": {
+    "keys": [
+      "linkedin",
+      "领英",
+      "linkedin_profile"
+    ],
+    "type": "text"
+  },
+  "socialLinks.github": {
+    "keys": [
+      "github",
+      "git",
+      "github_profile",
+      "github主页"
+    ],
+    "type": "text"
+  },
+  "intent.expectedCity": {
+    "keys": [
+      "expectedcity",
+      "expected_city",
+      "expectcity",
+      "expect_city",
+      "期望城市",
+      "期望工作城市",
+      "意向城市",
+      "工作城市",
+      "期望工作地点",
+      "preferred_location",
+      "work_city",
+      "工作地"
+    ],
+    "type": "text"
+  },
+  "intent.expectedSalary": {
+    "keys": [
+      "expectedsalary",
+      "expected_salary",
+      "expectsalary",
+      "salary",
+      "期望薪资",
+      "期望薪酬",
+      "薪资要求",
+      "薪酬期望",
+      "expected_salary_range"
+    ],
+    "type": "text"
+  },
+  "intent.expectedPosition": {
+    "keys": [
+      "expectedposition",
+      "expected_position",
+      "expectposition",
+      "意向岗位",
+      "期望职位",
+      "求职意向",
+      "应聘岗位",
+      "意向职位",
+      "申请职位",
+      "position_applied",
+      "desired_position",
+      "job_title_wanted"
+    ],
+    "type": "text"
+  },
+  "intent.availableDate": {
+    "keys": [
+      "available",
+      "availability",
+      "available_date",
+      "到岗时间",
+      "可到岗时间",
+      "预计到岗",
+      "入职时间",
+      "可入职时间",
+      "start_date",
+      "available_from",
+      "onboard_date"
+    ],
+    "type": "date"
+  },
+  "basic.nation": {
+    "keys": [
+      "nation",
+      "ethnicity",
+      "race",
+      "minzu",
+      "民族",
+      "ethnic_group"
+    ],
+    "type": "select"
+  }
+}

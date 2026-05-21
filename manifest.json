@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "一键填表 — 简历自动填充",
+  "version": "1.2.1",
+  "description": "智能识别招聘网站表单字段，一键填充简历信息。支持中英文、覆盖国企/互联网/外企。",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "一键填表"
+  },
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background/background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["lib/pdf.worker.min.js", "rules/site_overrides.json", "rules/field_mapping.json"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

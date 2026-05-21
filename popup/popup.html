@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一键填表</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>一键填表</h1>
+      <span class="version">v1.2.1</span>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="fill">填充</button>
+      <button class="tab" data-tab="resume">简历</button>
+      <button class="tab" data-tab="settings">设置</button>
+    </nav>
+
+    <!-- Fill tab -->
+    <section id="tab-fill" class="tab-content active">
+      <div class="info-row">
+        <span id="fieldCount">当前页面: 等待扫描</span>
+        <button id="btnScan" class="btn btn-sm">扫描</button>
+      </div>
+      <div class="fill-options">
+        <label class="checkbox-label">
+          <input type="checkbox" id="chkIncremental" checked>
+          增量填充（跳过已填字段）
+        </label>
+        <span class="cache-indicator" id="cacheIndicator" title="映射缓存状态"></span>
+      </div>
+      <button id="btnFill" class="btn btn-primary btn-block" disabled>一键填充</button>
+      <div id="fillStatus" class="status hidden"></div>
+      <div class="divider">预览匹配</div>
+      <div id="previewArea" class="preview">
+        <p class="muted">点击"扫描"查看页面表单字段</p>
+      </div>
+    </section>
+
+    <!-- Resume tab -->
+    <section id="tab-resume" class="tab-content">
+      <!-- Import -->
+      <div class="import-bar">
+        <button id="btnImportFile" class="btn btn-sm">📄 导入简历文件</button>
+        <input type="file" id="importFileInput" accept=".pdf,.docx,.doc,.txt" class="hidden">
+        <span class="import-hint">PDF / Word / TXT</span>
+      </div>
+
+      <!-- Basic info -->
+      <div class="section-title">基本信息</div>
+      <div class="form-group">
+        <label>姓名</label>
+        <input type="text" id="r_name" placeholder="王雪欣">
+      </div>
+      <div class="form-row">
+        <div class="form-group flex-1">
+          <label>性别</label>
+          <select id="r_gender"><option value="">--</option><option value="女">女</option><option value="男">男</option></select>
+        </div>
+        <div class="form-group flex-1">
+          <label>出生年月</label>
+          <input type="text" id="r_birth" placeholder="2002-06">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group flex-1">
+          <label>手机</label>
+          <input type="text" id="r_phone" placeholder="13800138000">
+        </div>
+        <div class="form-group flex-1">
+          <label>邮箱</label>
+          <input type="text" id="r_email" placeholder="example@mail.com">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group flex-1">
+          <label>政治面貌</label>
+          <select id="r_politicalStatus"><option value="">--</option><option value="中共党员">中共党员</option><option value="中共预备党员">中共预备党员</option><option value="共青团员">共青团员</option><option value="群众">群众</option></select>
+        </div>
+        <div class="form-group flex-1">
+          <label>民族</label>
+          <select id="r_nation"><option value="">--</option><option value="汉族">汉族</option><option value="蒙古族">蒙古族</option><option value="回族">回族</option><option value="藏族">藏族</option><option value="维吾尔族">维吾尔族</option><option value="苗族">苗族</option><option value="彝族">彝族</option><option value="壮族">壮族</option><option value="满族">满族</option></select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group flex-1">
+          <label>出生年月</label>
+          <input type="text" id="r_birth" placeholder="2002-06">
+        </div>
+        <div class="form-group flex-1">
+          <label>身份证</label>
+          <input type="text" id="r_idCard" placeholder="选填">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group flex-1">
+          <label>籍贯</label>
+          <input type="text" id="r_nativePlace" placeholder="省份-城市">
+        </div>
+        <div class="form-group flex-1">
+          <label>户口所在地</label>
+          <input type="text" id="r_hukou" placeholder="省份-城市">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>现居住地</label>
+        <input type="text" id="r_currentCity" placeholder="成都">
+      </div>
+
+      <!-- Education -->
+      <div class="section-title">教育经历</div>
+      <div id="eduEntries">
+        <!-- Dynamic entries -->
+      </div>
+      <button id="btnAddEdu" class="btn btn-sm btn-add">+ 添加教育经历</button>
+
+      <!-- Internships -->
+      <div class="section-title">实习/工作经历</div>
+      <div id="intEntries">
+        <!-- Dynamic entries -->
+      </div>
+      <button id="btnAddInt" class="btn btn-sm btn-add">+ 添加实习经历</button>
+
+      <!-- Projects -->
+      <div class="section-title">项目经历</div>
+      <div id="projEntries">
+        <!-- Dynamic entries -->
+      </div>
+      <button id="btnAddProj" class="btn btn-sm btn-add">+ 添加项目经历</button>
+
+      <!-- Skills & other -->
+      <div class="section-title">技能 & 其他</div>
+      <div class="form-group">
+        <label>专业技能</label>
+        <textarea id="r_skills" rows="3" placeholder="Python, SQL, Excel..."></textarea>
+      </div>
+      <div class="form-group">
+        <label>证书</label>
+        <input type="text" id="r_certificates" placeholder="CET-6, ...">
+      </div>
+      <div class="form-group">
+        <label>获奖</label>
+        <textarea id="r_awards" rows="2" placeholder="全国大学生数学竞赛一等奖..."></textarea>
+      </div>
+      <div class="form-group">
+        <label>语言能力</label>
+        <input type="text" id="r_languages" placeholder="英语 CET-6">
+      </div>
+      <div class="form-group">
+        <label>自我评价</label>
+        <textarea id="r_selfIntro" rows="3" placeholder="简要自我评价..."></textarea>
+      </div>
+
+      <div class="section-title">求职意向</div>
+      <div class="form-row">
+        <div class="form-group flex-1">
+          <label>期望城市</label>
+          <input type="text" id="r_expectedCity" placeholder="成都">
+        </div>
+        <div class="form-group flex-1">
+          <label>期望薪资</label>
+          <input type="text" id="r_expectedSalary" placeholder="面议">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group flex-1">
+          <label>意向岗位</label>
+          <input type="text" id="r_expectedPosition" placeholder="数据分析 / AI产品">
+        </div>
+        <div class="form-group flex-1">
+          <label>到岗时间</label>
+          <input type="text" id="r_availableDate" placeholder="2027-07">
+        </div>
+      </div>
+
+      <button id="btnSaveResume" class="btn btn-primary btn-block">保存简历</button>
+    </section>
+
+    <!-- Settings tab -->
+    <section id="tab-settings" class="tab-content">
+      <div class="form-group">
+        <label>DeepSeek API Key（可选，启用智能匹配和文件导入）</label>
+        <input type="password" id="s_apiKey" placeholder="sk-...">
+      </div>
+      <div class="form-group">
+        <label>API 地址</label>
+        <input type="text" id="s_apiUrl" placeholder="https://api.deepseek.com/v1/chat/completions">
+      </div>
+      <div class="form-group">
+        <label>模型名称</label>
+        <input type="text" id="s_model" placeholder="deepseek-chat（V4填这个即可）">
+      </div>
+      <div class="form-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="s_autoFill" checked>
+          扫描后自动填充
+        </label>
+      </div>
+      <button id="btnSaveSettings" class="btn btn-primary btn-block">保存设置</button>
+      <div class="divider">数据管理</div>
+      <div class="btn-row">
+        <button id="btnExport" class="btn btn-sm">导出 JSON</button>
+        <button id="btnImport" class="btn btn-sm">导入 JSON</button>
+        <input type="file" id="jsonImportFile" accept=".json" class="hidden">
+      </div>
+    </section>
+
+    <!-- Loading overlay -->
+    <div id="loadingOverlay" class="overlay hidden">
+      <div class="spinner"></div>
+      <p id="loadingText">解析中...</p>
+    </div>
+
+    <footer>
+      <span id="statusDot" class="dot"></span>
+      <span id="statusText">就绪</span>
+    </footer>
+  </div>
+
+  <script src="../lib/jszip.min.js"></script>
+  <script src="../lib/pdf.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
